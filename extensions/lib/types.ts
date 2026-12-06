@@ -91,6 +91,7 @@ export interface RouteState {
 	lastCompactionId: string | null;
 	turnsInComplex: number;
 	thinkingMode: "slot" | "manual";
+	pinnedThinking?: ModelThinkingLevel;
 	lastRequestThinking?: ModelThinkingLevel;
 }
 
