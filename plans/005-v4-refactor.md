@@ -1,6 +1,6 @@
 # 005：v4.0.0 精简架构与路由模型重构
 
-状态：实施中（分支 `refactor/v4`）。
+状态：已完成离线与真实宿主 `SessionManager` 验收（分支 `refactor/v4`，待用户审阅合并及按需发布 v4.0.0）。
 
 ## 核心决策
 
@@ -12,8 +12,8 @@
 ## 阶段清单
 
 - [x] Phase 0：建 `refactor/v4` 分支、补 `tsconfig.json` / `typecheck` / CI、清理 `plans/` 缓存与本机路径
-- [ ] Phase 1：`lib/types.ts` + `lib/config.ts`（跨 provider 槽位、按槽位 thinking、严格校验、移除静默改配置）
-- [ ] Phase 2：`lib/session-input.ts` + `lib/classifier.ts` + `lib/usage.ts` + `lib/diagnostics.ts`
-- [ ] Phase 3：`lib/engine.ts`（v4 统一状态机 + 拆分为模块化路由测试）
-- [ ] Phase 4：薄入口 `extensions/jev-router.ts` + `lib/commands.ts`（增强 `status`/`usage`，新增 `reset`/`thinking`）+ 真实宿主测试
-- [ ] Phase 5：重写中英 README、修复 `scripts/live-agent-smoke.ts`、全量验收
+- [x] Phase 1：`lib/types.ts` + `lib/config.ts`（跨 provider 槽位、按槽位 thinking、严格校验、移除静默改配置）
+- [x] Phase 2：`lib/session-input.ts` + `lib/classifier.ts` + `lib/usage.ts` + `lib/diagnostics.ts`
+- [x] Phase 3：`lib/engine.ts`（v4 统一状态机 + 拆分为模块化路由测试）
+- [x] Phase 4：薄入口 `extensions/jev-router.ts` + `lib/commands.ts`（增强 `status`/`usage`，新增 `reset`/`thinking`）+ 真实宿主测试
+- [x] Phase 5：重写中英 README、修复 `scripts/live-agent-smoke.ts`、全量验收

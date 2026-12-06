@@ -1,7 +1,7 @@
 {
   "name": "@caph42/pi-jev-router",
   "version": "3.0.0",
-  "description": "Jev virtual model routing for pi with fixed, guarded adaptive and record strategies.",
+  "description": "Virtual model routing for pi with sticky adaptive and fixed strategies, cross-provider slots, and per-slot thinking levels.",
   "keywords": [
     "pi-package",
     "pi",

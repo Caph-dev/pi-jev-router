@@ -33,6 +33,8 @@ cd ~/Workspace/pi-packages/pi-jev-router
 
 git status --short          # must be clean
 git pull                    # stay in sync with origin
+npm test                    # verify unit tests pass
+npm run typecheck           # verify strict TypeScript check passes
 npm pack --dry-run          # verify the package name, version, and file list
 npm version patch           # or minor / major — see below
 git push --follow-tags
