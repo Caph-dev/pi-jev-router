@@ -147,15 +147,15 @@ export type DecisionReason =
 	| "already-evaluated"
 	| "keep-state";
 
-export interface RecentTurn {
+export type RecentTurn = {
 	user: string;
 	assistant: string[];
-}
+};
 
-export interface AdaptiveClassifierInput {
+export type AdaptiveClassifierInput = {
 	current: string;
 	recentTurns: RecentTurn[];
 	historyPartial: boolean;
-}
+};
 
 export type ClassifierInput = AdaptiveClassifierInput | { prompt: string };

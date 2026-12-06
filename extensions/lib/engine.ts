@@ -180,7 +180,7 @@ function isConfiguredOrSaved(
 		config.models.direct,
 	];
 	if (configured.some((entry) => entry !== null && sameModel(entry, target))) return true;
-	return Boolean(saved && saved.provider === target.provider && saved.model === target.model);
+	return Boolean(saved && saved.provider === target.provider && saved.model === target.id);
 }
 
 function resolveThinking(
