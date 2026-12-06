@@ -1,23 +1,28 @@
 {
   "strategy": "adaptive",
-  "diagnostics": { "record": false },
-  "adaptive": {
-    "handoffTools": ["edit", "write"],
-    "handoffPolicy": "guarded",
-    "handoffThreshold": 0.2,
-    "maxHandoffContextTokens": 50000,
-    "decisionTimeoutMs": 3000,
-    "downgradeThreshold": 0.15,
-    "minDwellTurns": 2,
-    "historyMaxTurns": 4,
-    "historyCharLimit": 8000
-  },
   "provider": "openai-codex",
   "models": {
     "complex": "gpt-6.1-sol",
     "standard": "gpt-6.1-terra",
     "implementation": "gpt-6-luna",
     "direct": null
+  },
+  "classifier": {
+    "provider": "typesafe",
+    "id": "jev-latest",
+    "timeoutMs": 3000
+  },
+  "threshold": 0.5,
+  "promptLimit": 16000,
+  "adaptive": {
+    "handoffPolicy": "guarded",
+    "handoffThreshold": 0.2,
+    "handoffTools": ["edit", "write"],
+    "downgradeThreshold": 0.15,
+    "minDwellTurns": 2,
+    "resetOnCompaction": false,
+    "historyMaxTurns": 4,
+    "historyCharLimit": 8000
   },
   "virtual": {
     "provider": "jev",
@@ -27,11 +32,8 @@
     "contextWindow": 272000,
     "maxTokens": 128000
   },
-  "classifier": {
-    "provider": "typesafe",
-    "id": "jev-latest"
+  "diagnostics": {
+    "record": false
   },
-  "threshold": 0.5,
-  "promptLimit": 16000,
   "debug": false
 }
