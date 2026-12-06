@@ -40,13 +40,13 @@
 
 本机真实宿主专项：
 
-	PI_ROUTER_HOST_MODULE=/Users/caph/.local/share/fnm/node-versions/v24.15.0/installation/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.js npm test -- test/host-session.test.ts
+	PI_ROUTER_HOST_MODULE=/path/to/@earendil-works/pi-coding-agent/dist/index.js npm test -- test/host-session.test.ts
 
 结果：4 tests，4 pass，0 fail，0 skipped，exit 0。
 
 完整套件包含真实宿主：
 
-	PI_ROUTER_HOST_MODULE=/Users/caph/.local/share/fnm/node-versions/v24.15.0/installation/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.js npm test
+	PI_ROUTER_HOST_MODULE=/path/to/@earendil-works/pi-coding-agent/dist/index.js npm test
 
 结果：153 tests，153 pass，0 fail，0 skipped，exit 0。
 
@@ -126,7 +126,7 @@ virtual 展示变化不改变 configKey、不重复保存。迟到 success/rejec
 脚本：scripts/live-agent-smoke.ts；完整脱敏元数据见 [live-smoke-results.json](./live-smoke-results.json)。
 该脚本独立于 npm test，必须显式 JEV_ROUTER_LIVE=1。执行入口：
 
-	export PI_ROUTER_HOST_MODULE=/Users/caph/.local/share/fnm/node-versions/v24.15.0/installation/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.js
+	export PI_ROUTER_HOST_MODULE=/path/to/@earendil-works/pi-coding-agent/dist/index.js
 	JEV_ROUTER_LIVE=1 node scripts/live-agent-smoke.ts core
 	JEV_ROUTER_LIVE=1 node scripts/live-agent-smoke.ts cancel
 	JEV_ROUTER_LIVE=1 node scripts/live-agent-smoke.ts retry

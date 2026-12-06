@@ -1,6 +1,6 @@
 # 实施计划
 
-当前最终整合版见 [003：最终路由实现与验证](./003-final-router.md)。以下 001/002 及其在线结果是 feat 基线的历史记录；涉及初始交接、fixed 输入和取消的描述已被 003 取代。
+当前进行中的主线重构见 [005：v4.0.0 精简架构与路由模型重构](./005-v4-refactor.md)。以下 001–004 及其在线结果均为历史归档记录（`jev-hiroute-review.html` 与 `.html-cache/` 已在 v4 清理中移除）。
 
 未实施的后续候选项见 [issue-roadmap.md](./issue-roadmap.md)。
 

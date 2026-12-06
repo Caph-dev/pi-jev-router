@@ -32,7 +32,8 @@
     "access": "public"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "typecheck": "node scripts/typecheck.mjs"
   },
   "pi": {
     "extensions": [
@@ -44,6 +45,6 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19.0"
   }
 }

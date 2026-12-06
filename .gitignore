@@ -17,3 +17,6 @@ jev-router.local.json
 
 # npm auth (never commit tokens)
 .npmrc
+
+# local plan renderer cache
+plans/.html-cache/

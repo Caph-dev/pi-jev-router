@@ -1,6 +1,6 @@
 # 004 adaptive-v3：重新判定难度与切换模型的时机
 
-状态：实施中。Roadmap：https://github.com/Caph-dev/pi-jev-router/issues/1
+状态：历史归档（已随 v2.0.0 / v3.0.0 发布，现由 [005：v4 重构路线](./005-v4-refactor.md) 取代）。Roadmap：https://github.com/Caph-dev/pi-jev-router/issues/1
 基线：`19e6c13`，`npm test` 275 tests，268 pass，7 skip（宿主测试未配置 `PI_ROUTER_HOST_MODULE`）。
 
 ## 用户决策（2026-10-31）

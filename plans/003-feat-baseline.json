@@ -1,5 +1,5 @@
 {
-  "source": "/Users/caph/Workspace/pi-packages/pi-jev-router-adaptive-routing",
+  "source": "pi-jev-router-adaptive-routing",
   "sourceBranch": "feat/adaptive-routing",
   "sourceHead": "bb854b2e8f91b70dfc95a0a679966d37dd3348fa",
   "destinationBranch": "feat/final-router",

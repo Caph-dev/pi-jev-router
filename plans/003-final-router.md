@@ -2,7 +2,7 @@
 
 ## 交付位置与基线
 
-- 工作目录：`/Users/caph/Workspace/pi-packages/pi-jev-router-final`。
+- 工作目录：`pi-jev-router-final`（临时整合 worktree）。
 - 新分支：`feat/final-router`，创建自 `feat/adaptive-routing`。
 - Git HEAD：`bb854b2e8f91b70dfc95a0a679966d37dd3348fa`。main 与 feat 的差异原本都在未提交工作树中，不能仅用分支提交解释实现来源。
 - 创建后复制 feat 的全部 20 个 tracked / 非忽略 untracked 文件，并逐文件验证 SHA-256 一致。
@@ -66,8 +66,8 @@
 ### 离线与真实 SessionManager
 
 ~~~sh
-cd /Users/caph/Workspace/pi-packages/pi-jev-router-final
-PI_ROUTER_HOST_MODULE=/Users/caph/.local/share/fnm/node-versions/v24.15.0/installation/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.js npm test
+cd <worktree>/pi-jev-router-final
+PI_ROUTER_HOST_MODULE=/path/to/@earendil-works/pi-coding-agent/dist/index.js npm test
 ~~~
 
 ~~~text
@@ -89,8 +89,8 @@ skipped 0
 本次实际执行的命令：
 
 ~~~sh
-node /Users/caph/.pi/agent/npm/node_modules/typescript/lib/tsc.js \
-  --project /var/folders/fc/qdm51jvd7f11661zwl42j58r0000gn/T/jev-final-baseline-5jrd7y5r/tsconfig.json
+node /path/to/typescript/lib/tsc.js \
+  --project /tmp/jev-final-baseline/tsconfig.json
 git diff --check
 npm pack --dry-run --ignore-scripts --json
 ~~~
@@ -113,8 +113,8 @@ npm pack --dry-run --ignore-scripts --json
 
 ~~~sh
 git diff --no-index \
-  /Users/caph/Workspace/pi-packages/pi-jev-router-adaptive-routing/extensions/jev-router.ts \
-  /Users/caph/Workspace/pi-packages/pi-jev-router-final/extensions/jev-router.ts
+  <worktree-a>/extensions/jev-router.ts \
+  <worktree-b>/extensions/jev-router.ts
 ~~~
 
 有差异时该命令返回 1 属于正常 diff 结果。后续如需验证质量/费用，应让 fixed、guarded adaptive、first-write adaptive 和固定物理模型跑相同任务及隐藏检查；本次不据离线通过结果推断优劣。

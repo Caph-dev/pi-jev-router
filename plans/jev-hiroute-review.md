@@ -402,7 +402,7 @@ locked 阶段永不进入交接分支。模拟“返回新状态后主模型失�
 本机入口与拟新增测试的执行方式：
 
 ```sh
-PI_ROUTER_HOST_MODULE=/Users/caph/.local/share/fnm/node-versions/v24.15.0/installation/lib/node_modules/@earendil-works/pi-coding-agent/dist/index.js npm test -- test/host-session.test.ts
+PI_ROUTER_HOST_MODULE=/path/to/@earendil-works/pi-coding-agent/dist/index.js npm test -- test/host-session.test.ts
 ```
 
 上述命令已执行：4 tests、4 pass、0 fail、0 skipped。其他机器先定位自己的安装入口。测试构造持久记录，不代表真实 agent loop smoke。
