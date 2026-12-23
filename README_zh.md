@@ -3,7 +3,7 @@
 [English](README.md)
 
 [![npm version](https://img.shields.io/npm/v/@caph42/pi-jev-router)](https://www.npmjs.com/package/@caph42/pi-jev-router)
-[![license](https://img.shields.io/npm/l/@caph42/pi-jev-router)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 `pi-jev-router` 是 [pi](https://pi.dev) 扩展，注册虚拟模型 `jev/auto`，根据任务复杂度与执行阶段自动将请求路由到对应的物理模型。
 
@@ -158,4 +158,4 @@ PI_ROUTER_HOST_MODULE=/absolute/path/to/@earendil-works/pi-coding-agent/dist/ind
 
 ## 许可证
 
-MIT，条款见 [`LICENSE`](LICENSE)。
+MITNC-1.0，条款见 [`LICENSE`](LICENSE)。
