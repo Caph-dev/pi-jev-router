@@ -3,7 +3,7 @@
 [简体中文](README_zh.md)
 
 [![npm version](https://img.shields.io/npm/v/@caph42/pi-jev-router)](https://www.npmjs.com/package/@caph42/pi-jev-router)
-[![license](https://img.shields.io/npm/l/@caph42/pi-jev-router)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 `pi-jev-router` is a [pi](https://pi.dev) extension that registers one virtual model (`jev/auto`) and routes each request to a configured physical model based on prompt complexity and execution phase.
 
@@ -159,4 +159,4 @@ Opt-in billable live smoke tests are in [`scripts/live-agent-smoke.ts`](scripts/
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MITNC-1.0 — see [`LICENSE`](LICENSE).
